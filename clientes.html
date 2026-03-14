@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Área do Cliente</title>
+<link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body>
+
+<h1>Área do Cliente</h1>
+
+<h2>🎮 Jogos</h2>
+
+<div class="card">
+
+<h3>Minecraft</h3>
+
+<button onclick="window.open('https://classic.minecraft.net')">
+Jogar
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>GTA</h3>
+
+<button onclick="window.open('https://gta.com.ua/files/gta2/')">
+Jogar
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>Mortal Kombat</h3>
+
+<button onclick="window.open('https://www.retrogames.cc/arcade-games/mortal-kombat-ii-rev-l3-1.html')">
+Jogar
+</button>
+
+</div>
+
+<h2>🛠 Ferramentas</h2>
+
+<div class="card">
+
+<h3>Rastreador IP</h3>
+
+<button onclick="verIP()">Mostrar IP</button>
+
+<p id="ip"></p>
+
+</div>
+
+<div class="card">
+
+<h3>Mini navegador</h3>
+
+<input id="url" placeholder="https://site.com">
+
+<button onclick="window.open(document.getElementById('url').value)">
+Abrir
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>Editor Arduino</h3>
+
+<textarea style="width:100%;height:120px">
+
+void setup(){
+
+}
+
+void loop(){
+
+}
+
+</textarea>
+
+</div>
+
+<div class="card">
+
+<h3>YouTube → MP3</h3>
+
+<input placeholder="Link">
+
+<button onclick="alert('Simulação')">
+Converter
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>Downloads</h3>
+
+<a href="../downloads/arquivos.txt" download>
+Baixar arquivo
+</a>
+
+</div>
+
+<h2>☠ Menu Hacker</h2>
+
+<button>SQL Injector</button>
+<button>Port Scanner</button>
+<button>DDOS Tool</button>
+<button>Password Cracker</button>
+<button>Dark Web Scanner</button>
+
+<script>
+
+function verIP(){
+
+fetch("https://api.ipify.org?format=json")
+.then(r=>r.json())
+.then(d=>{
+
+document.getElementById("ip").innerText=d.ip
+
+})
+
+}
+
+</script>
+
+</body>
+</html>
